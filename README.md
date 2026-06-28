@@ -1,17 +1,49 @@
-# my_app_first
+# Flutter Calculator
 
-A new Flutter project.
+A modern Flutter calculator app with a responsive UI, dark/light theme, and basic arithmetic operations.
 
-## Getting Started
+## ✨ Features
 
-This project is a starting point for a Flutter application.
+* Basic arithmetic operations (+, −, ×, ÷)
+* Dark & Light theme toggle
+* Responsive design for mobile devices
+* Decimal number support
+* Backspace functionality
+* Material 3 UI
+* Clean and modern interface
 
-A few resources to get you started if this is your first Flutter project:
+## 🛠️ Built With
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+* Flutter
+* Dart
+* Material 3
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## 📂 Project Structure
+
+```text
+lib/
+android/
+ios/
+web/
+windows/
+linux/
+macos/
+pubspec.yaml
+```
+
+## 🚀 Getting Started
+
+```bash
+flutter pub get
+flutter run
+```
+
+## 📸 Screenshots
+
+Add screenshots here after uploading them.
+
+## 👨‍💻 Author
+
+**Usman Ilyas**
+
+GitHub: https://github.com/Usman-Ilyas-11
