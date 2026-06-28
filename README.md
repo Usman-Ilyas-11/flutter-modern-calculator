@@ -38,9 +38,7 @@ flutter pub get
 flutter run
 ```
 
-## 📸 Screenshots
 
-Add screenshots here after uploading them.
 
 ## 👨‍💻 Author
 
